@@ -1,7 +1,8 @@
 
 # Decision Tree :
 
-![Decision Tree](https://github.com/kivancgnlp/BengKiv_Thyroid_Staging_App/blob/main/Documents/Images/Weka%20Classifier%20Tree%20Visualizer%20J48.png)
+![Decision Tree](https://github.com/kivancgnlp/BengKiv_Thyroid_Staging_App/blob/main/Documents/Images/Weka%20Classifier%20Tree%20Visualizer%20J48%20Root%20Arranged.png)
+
 
 # References :
 
